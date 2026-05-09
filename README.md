@@ -7,7 +7,7 @@ Soy un apasionado de la arquitectura de software y el desarrollo de sistemas rob
 ---
 
 ## 🚀 Lo que estoy haciendo ahora
-- 💻 Desarrollando **Secure Bank**, una aplicación de banca web con autenticación avanzada.
+- 💻 Desarrollando aplicaciones seguras
 - 📚 Estudiando profundamente **Programación Orientada a Objetos** y patrones de diseño.
 - 🎯 Buscando mi primera oportunidad profesional en el mundo del desarrollo.
 
